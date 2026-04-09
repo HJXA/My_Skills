@@ -1,0 +1,8 @@
+{
+  "name": "llm-knowledge",
+  "description": "LLM 全技术链知识库 — 记录、整理和更新大模型相关的知识、想法和研究方向。涵盖预训练、中间训练、SFT、RL、Agentic RL 到推理部署的完整链条。",
+  "version": "1.0.0",
+  "author": {
+    "name": "HJXA"
+  }
+}
